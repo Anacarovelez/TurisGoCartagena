@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="660" viewBox="0 0 1620 660">
+<title>Diagrama de despliegue — entorno local implementado</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1620" height="660" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Diagrama de despliegue — entorno local implementado</text>
+<path d="M20,82 L32,70 L1212,70 L1212,618 L1200,630 L1200,82 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="1200" y1="82" x2="1212" y2="70" stroke="#2b3a42"/>
+<rect x="20" y="82" width="1180" height="548" fill="#fbfdfe" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="30" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«dispositivo»</text>
+<text x="30" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">Equipo local de desarrollo — Windows 11</text>
+<path d="M50,152 L62,140 L362,140 L362,328 L350,340 L350,152 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="350" y1="152" x2="362" y2="140" stroke="#2b3a42"/>
+<rect x="50" y="152" width="300" height="188" fill="#f9fbfc" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="60" y="168.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«entorno de ejecución»</text>
+<text x="60" y="184.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">Navegador web</text>
+<text x="60" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Chrome / Edge</text>
+<text x="60" y="219.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">SPA React (bundle de Vite)</text>
+<text x="60" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">token JWT en el almacenamiento</text>
+<text x="60" y="249.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">del navegador</text>
+<path d="M440,152 L452,140 L772,140 L772,328 L760,340 L760,152 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="760" y1="152" x2="772" y2="140" stroke="#2b3a42"/>
+<rect x="440" y="152" width="320" height="188" fill="#f9fbfc" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="450" y="168.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«entorno de ejecución»</text>
+<text x="450" y="184.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">Node.js — Vite (npm run dev)</text>
+<text x="450" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">puerto 5173</text>
+<text x="450" y="219.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">sirve el frontend</text>
+<text x="450" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">proxy /api → http://localhost:3000</text>
+<text x="450" y="249.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">(variable API_PROXY)</text>
+<path d="M440,412 L452,400 L772,400 L772,588 L760,600 L760,412 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="760" y1="412" x2="772" y2="400" stroke="#2b3a42"/>
+<rect x="440" y="412" width="320" height="188" fill="#f9fbfc" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="450" y="428.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«entorno de ejecución»</text>
+<text x="450" y="444.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">Node.js — API Express</text>
+<text x="450" y="464.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">npm start / npm run dev (nodemon)</text>
+<text x="450" y="479.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">puerto 3000 (PORT)</text>
+<text x="450" y="494.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">variables de .env: DB_HOST, DB_PORT,</text>
+<text x="450" y="509.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">DB_USER, DB_PASSWORD, DB_NAME,</text>
+<text x="450" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">JWT_SECRET, JWT_EXPIRES_IN, PORT</text>
+<path d="M880,282 L892,270 L1182,270 L1182,588 L1170,600 L1170,282 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="1170" y1="282" x2="1182" y2="270" stroke="#2b3a42"/>
+<rect x="880" y="282" width="290" height="318" fill="#f9fbfc" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="890" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«servidor de base de datos»</text>
+<text x="890" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">MySQL Server 9.6</text>
+<text x="890" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">puerto 3306</text>
+<text x="890" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start"></text>
+<text x="890" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">sistema_turismo_cartagena</text>
+<text x="890" y="379.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   (base real del proyecto)</text>
+<text x="890" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start"></text>
+<text x="890" y="409.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">turisgo_prueba_restauracion</text>
+<text x="890" y="424.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   (copia para pruebas; se restaura</text>
+<text x="890" y="439.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   desde el último respaldo VÁLIDO)</text>
+<text x="890" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start"></text>
+<text x="890" y="469.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">turisgo_verificacion_respaldo</text>
+<text x="890" y="484.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   (temporal de npm run respaldo-bd)</text>
+<path d="M1250,82 L1262,70 L1602,70 L1602,318 L1590,330 L1590,82 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="1590" y1="82" x2="1602" y2="70" stroke="#2b3a42"/>
+<rect x="1250" y="82" width="340" height="248" fill="#eef6f2" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="1260" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«desplegado»</text>
+<text x="1260" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">Nube AWS (producción)</text>
+<text x="1260" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">DESPLEGADO el 29-nov-2026.</text>
+<text x="1260" y="149.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">CloudFront + S3 (frontend),</text>
+<text x="1260" y="164.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">EC2 con Node.js 24 y PM2 (API)</text>
+<text x="1260" y="179.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">y RDS MySQL 9.7.4.</text>
+<text x="1260" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Ver diagramas 12 y 13.</text>
+<text x="1260" y="209.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Este diagrama muestra el entorno</text>
+<text x="1260" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">local de desarrollo.</text>
+<polyline points="350.0,240.0 440.0,240.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="360.2" y="229.0" width="69.6" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="395.0" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">HTTP :5173</text>
+<polyline points="600.0,340.0 600.0,400.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="543.6" y="359.0" width="112.7" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="600.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">HTTP /api (proxy)</text>
+<polyline points="760.0,475.5 880.0,457.2" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="760.6" y="455.4" width="118.9" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="820.0" y="466.4" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">TCP :3306 (mysql2)</text>
+<polyline points="440.0,334.0 293.6,420.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<rect x="322.8" y="366.0" width="88.1" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="366.8" y="377.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle" font-style="italic">npm run build</text><text x="366.8" y="390.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle" font-style="italic">(vite build)</text>
+<rect x="50" y="420" width="300" height="110" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<path d="M332,420 L350,438 L332,438 Z" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="200" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«artefacto»</text>
+<text x="200" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">dist/ (npm run build)</text>
+<text x="60" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">HTML, JS y CSS estáticos</text>
+<text x="60" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">generados por Vite; en producción</text>
+<text x="60" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">se publican en Amazon S3</text>
+</svg>

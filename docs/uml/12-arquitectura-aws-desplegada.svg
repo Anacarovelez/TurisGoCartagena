@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="820" viewBox="0 0 1700 820">
+<title>Arquitectura cloud desplegada de TurisGo Cartagena en AWS (us-east-1)</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1700" height="820" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Arquitectura cloud desplegada de TurisGo Cartagena en AWS (us-east-1)</text>
+<rect x="210" y="100" width="235.04000000000002" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="218" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Cuenta de AWS · región us-east-1</text>
+<rect x="210" y="120" width="1470" height="680" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<rect x="600" y="360" width="120.80000000000001" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="608" y="374.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">VPC por defecto</text>
+<rect x="600" y="380" width="800" height="390" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<path d="M710,442 L722,430 L1032,430 L1032,728 L1020,740 L1020,442 Z" fill="#dfe9ee" stroke="#2b3a42"/>
+<line x1="1020" y1="442" x2="1032" y2="430" stroke="#2b3a42"/>
+<rect x="710" y="442" width="310" height="298" fill="#f9fbfc" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="720" y="458.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="start" font-style="italic">«backend · IaaS»</text>
+<text x="720" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="start" font-weight="bold">EC2 t4g.micro · Amazon Linux 2023</text>
+<text x="720" y="494.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Node.js 24 + PM2 (reinicio automático)</text>
+<text x="720" y="509.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">API Express 5 · puerto 3000</text>
+<text x="720" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">JWT · Helmet · CORS · límites</text>
+<text x="720" y="539.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Grupo de seguridad: 3000 solo</text>
+<text x="720" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   desde CloudFront</text>
+<text x="720" y="569.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Sin SSH: Session Manager</text>
+<text x="720" y="584.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">.env con chmod 600</text>
+<text x="720" y="599.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Rol IAM (sin claves guardadas)</text>
+<polyline points="160.0,426.0 240.0,427.4" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="180.6" y="415.7" width="38.8" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="200.0" y="426.7" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">HTTPS</text>
+<polyline points="540.0,354.1 646.8,300.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="561.7" y="316.0" width="63.4" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="593.4" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">/*  (OAC)</text>
+<polyline points="540.0,478.9 710.0,534.4" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="565.6" y="495.7" width="118.9" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="625.0" y="506.7" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">/api/*  HTTP :3000</text>
+<polyline points="1020.0,587.0 1120.0,588.3" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1016.7" y="576.6" width="106.6" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1070.0" y="587.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">MySQL 3306 + TLS</text>
+<polyline points="998.2,430.0 1109.9,300.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="991.5" y="344.0" width="125.0" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1054.0" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">descarga el paquete</text>
+<polyline points="540.0,643.2 710.0,612.7" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<rect x="562.5" y="616.9" width="125.0" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="625.0" y="627.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle" font-style="italic">rol de la instancia</text>
+<path d="M20,50 L1666,50 L1680,64 L1680,96 L20,96 Z" fill="#fff8dc" stroke="#2b3a42"/>
+<text x="28" y="67.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">DESPLEGADA el 29-nov-2026 · URL pública: https://d1lucw9l92b9tv.cloudfront.net · Arquitectura híbrida: EC2 (IaaS) + servicios administrados (RDS, S3, CloudFront).</text><text x="28" y="81.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Simplificación actual: el tramo CloudFront → EC2 viaja por HTTP al puerto 3000 (sin dominio propio); el navegador siempre usa HTTPS.</text>
+<g stroke="#2b3a42" stroke-width="1.5" fill="none"><circle cx="100" cy="390" r="10" fill="#ffffff"/><line x1="100" y1="400" x2="100" y2="426"/><line x1="83" y1="409" x2="117" y2="409"/><line x1="100" y1="426" x2="86" y2="446"/><line x1="100" y1="426" x2="114" y2="446"/></g>
+<text x="100" y="462.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Usuario</text><text x="100" y="477.6" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">(navegador)</text>
+<rect x="240" y="330" width="300" height="200" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="514" y="338" width="16" height="20"/><rect x="510" y="342" width="8" height="4"/><rect x="510" y="350" width="8" height="4"/></g>
+<text x="390" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«CDN · HTTPS»</text>
+<text x="390" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Amazon CloudFront</text>
+<text x="250" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">https://d1lucw9l92b9tv</text>
+<text x="250" y="399.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   .cloudfront.net (única URL)</text>
+<text x="250" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">/*      → S3 (frontend)</text>
+<text x="250" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">/api/* → EC2 (sin caché)</text>
+<text x="250" y="444.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">HTTP → HTTPS · rutas SPA</text>
+<rect x="620" y="160" width="330" height="140" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="924" y="168" width="16" height="20"/><rect x="920" y="172" width="8" height="4"/><rect x="920" y="180" width="8" height="4"/></g>
+<text x="785" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«frontend»</text>
+<text x="785" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Amazon S3 (privado)</text>
+<text x="630" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">React compilado (Vite dist/)</text>
+<text x="630" y="229.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Origin Access Control:</text>
+<text x="630" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">solo CloudFront puede leerlo</text>
+<rect x="1010" y="160" width="320" height="140" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="1304" y="168" width="16" height="20"/><rect x="1300" y="172" width="8" height="4"/><rect x="1300" y="180" width="8" height="4"/></g>
+<text x="1170" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«despliegue»</text>
+<text x="1170" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Amazon S3 (privado)</text>
+<text x="1020" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Paquete del backend</text>
+<text x="1020" y="229.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">para instalar en la EC2</text>
+<text x="1020" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">(nunca expuesto por CloudFront)</text>
+<path d="M1120,440 A132.5,10 0 0 1 1385,440 L1385,740 A132.5,10 0 0 1 1120,740 Z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<path d="M1120,440 A132.5,10 0 0 0 1385,440" fill="none" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="1252.5" y="462.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«administrado»</text>
+<text x="1252.5" y="478.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Amazon RDS for MySQL</text>
+<text x="1130" y="498.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">MySQL 9.7.4 · db.t4g.micro · 20 GB</text>
+<text x="1130" y="513.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Base turisgo_cartagena:</text>
+<text x="1130" y="528.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   24 tablas, migraciones 000–004</text>
+<text x="1130" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">TLS obligatorio · cifrada</text>
+<text x="1130" y="558.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Sin acceso público</text>
+<text x="1130" y="573.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Respaldo automático diario</text>
+<text x="1130" y="588.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Hora America/Bogota</text>
+<text x="1130" y="603.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Usuario turisgo_api: solo</text>
+<text x="1130" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   SELECT/INSERT/UPDATE/DELETE</text>
+<rect x="240" y="600" width="300" height="140" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="514" y="608" width="16" height="20"/><rect x="510" y="612" width="8" height="4"/><rect x="510" y="620" width="8" height="4"/></g>
+<text x="390" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«identidad»</text>
+<text x="390" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">AWS IAM</text>
+<text x="250" y="654.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">turisgo-ec2-role: Session</text>
+<text x="250" y="669.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Manager + lectura del bucket</text>
+<text x="250" y="684.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">de despliegue</text>
+<text x="250" y="699.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Usuario turisgo-cli (no raíz)</text>
+<rect x="1400" y="160" width="260" height="140" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="1634" y="168" width="16" height="20"/><rect x="1630" y="172" width="8" height="4"/><rect x="1630" y="180" width="8" height="4"/></g>
+<text x="1530" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«control de costos»</text>
+<text x="1530" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">AWS Budgets</text>
+<text x="1410" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Alerta por correo:</text>
+<text x="1410" y="229.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">USD 10 al mes</text>
+</svg>

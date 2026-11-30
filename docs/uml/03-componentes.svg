@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="920" viewBox="0 0 1700 920">
+<title>Diagrama de componentes — TurisGo Cartagena</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1700" height="920" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Diagrama de componentes — TurisGo Cartagena</text>
+<rect x="20" y="50" width="382.88000000000005" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="28" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Frontend — React 19 + Vite (TurisGoCartagena-frontend)</text>
+<rect x="20" y="70" width="560" height="760" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<rect x="640" y="50" width="396.32000000000005" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="648" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Backend — Node.js + Express 5 (TurisGoCartagena-Backend)</text>
+<rect x="640" y="70" width="640" height="760" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<polyline points="290.0,183.5 310.0,186.5" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="435.0,320.0 435.0,340.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="165.0,240.0 165.0,260.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="310.0,293.0 300.0,300.0 300.0,440.0 290.0,440.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="40.0,307.1 25.0,307.0 25.0,600.0 40.0,600.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="560.0,293.0 570.0,300.0 570.0,600.0 290.0,600.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="165.0,655.0 165.0,710.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="133.3" y="671.5" width="63.4" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="165.0" y="682.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">HTTP /api</text>
+<polyline points="290.0,757.4 610.0,757.0 610.0,150.0 660.0,150.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="559.8" y="442.5" width="100.4" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="610.0" y="453.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">REST JSON + JWT</text>
+<polyline points="940.0,159.0 960.0,160.3" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="960.0,229.3 940.0,237.2" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="1110.0,250.0 1110.0,270.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="800.0,355.0 800.0,375.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="960.0,472.1 903.3,505.0" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="960.0,406.8 940.0,409.7" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="1260.0,385.0 1400.0,385.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1273.6" y="374.0" width="112.7" height="46" fill="#ffffff" opacity="0.92"/>
+<text x="1330.0" y="385.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">SQL parametrizado</text><text x="1330.0" y="398.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(pool mysql2</text><text x="1330.0" y="412.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">de config/db.js)</text>
+<polyline points="1244.5,520.0 1400.0,447.7" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="1260.0,594.0 1400.0,604.7" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<polyline points="1260.0,671.6 1400.0,642.8" fill="none" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<rect x="1267.5" y="646.2" width="125.0" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1330.0" y="657.2" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle" font-style="italic">restauran el último</text><text x="1330.0" y="671.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle" font-style="italic">respaldo VÁLIDO</text>
+<rect x="40" y="90" width="250" height="150" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="264" y="98" width="16" height="20"/><rect x="260" y="102" width="8" height="4"/><rect x="260" y="110" width="8" height="4"/></g>
+<text x="165" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«React Router 7»</text>
+<text x="165" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Páginas (pages/)</text>
+<text x="50" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Home (Marketplace)</text>
+<text x="50" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Experiencia (detalle y reserva)</text>
+<text x="50" y="174.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Login · Registro</text>
+<text x="50" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">MisReservas (turista)</text>
+<text x="50" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Empresa (panel) · Admin</text>
+<rect x="310" y="90" width="250" height="230" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="534" y="98" width="16" height="20"/><rect x="530" y="102" width="8" height="4"/><rect x="530" y="110" width="8" height="4"/></g>
+<text x="435" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Módulos de panel (components/)</text>
+<text x="320" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">CatalogoEmpresa · HorariosExperiencia</text>
+<text x="320" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">ClientesEmpresa · ClienteDetalle</text>
+<text x="320" y="174.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">EquipoEmpresa · EmpleadoForm</text>
+<text x="320" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">NuevaReservaForm · ReservaPagos</text>
+<text x="320" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">flota/ FlotaEmpresa, Vehiculos,</text>
+<text x="320" y="219.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   Conductores, Asignaciones,</text>
+<text x="320" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   NuevoServicioForm</text>
+<text x="320" y="249.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">admin/ EmpresasAdmin, CuentasAdmin</text>
+<rect x="310" y="340" width="250" height="90" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="534" y="348" width="16" height="20"/><rect x="530" y="352" width="8" height="4"/><rect x="530" y="360" width="8" height="4"/></g>
+<text x="435" y="374.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Componentes genéricos (ui/)</text>
+<text x="320" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">TablaDatos · PanelFormulario · Campo</text>
+<rect x="40" y="260" width="250" height="95" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="264" y="268" width="16" height="20"/><rect x="260" y="272" width="8" height="4"/><rect x="260" y="280" width="8" height="4"/></g>
+<text x="165" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Sesión (context/auth)</text>
+<text x="50" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">AuthProvider: usuario y token</text>
+<text x="50" y="329.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">RutaProtegida por rol</text>
+<rect x="40" y="375" width="250" height="130" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="264" y="383" width="16" height="20"/><rect x="260" y="387" width="8" height="4"/><rect x="260" y="395" width="8" height="4"/></g>
+<text x="165" y="409.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Utilidades (utils/)</text>
+<text x="50" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">permisos.js (copia de la matriz)</text>
+<text x="50" y="444.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">panelEmpresa.js · flota.js</text>
+<text x="50" y="459.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">clientes.js · formato.js</text>
+<text x="50" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">imagenesCartagena.js</text>
+<rect x="40" y="545" width="250" height="110" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="264" y="553" width="16" height="20"/><rect x="260" y="557" width="8" height="4"/><rect x="260" y="565" width="8" height="4"/></g>
+<text x="165" y="579.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Cliente HTTP (services/api.js)</text>
+<text x="50" y="599.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fetch a /api con Bearer JWT</text>
+<text x="50" y="614.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">mensajes de error del backend</text>
+<text x="50" y="629.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">cierra la sesión ante un 401</text>
+<rect x="40" y="710" width="250" height="95" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="264" y="718" width="16" height="20"/><rect x="260" y="722" width="8" height="4"/><rect x="260" y="730" width="8" height="4"/></g>
+<text x="165" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«herramienta»</text>
+<text x="165" y="744.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Servidor de desarrollo Vite</text>
+<text x="50" y="764.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">proxy /api → API_PROXY</text>
+<text x="50" y="779.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">(por defecto localhost:3000)</text>
+<rect x="660" y="90" width="280" height="120" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="914" y="98" width="16" height="20"/><rect x="910" y="102" width="8" height="4"/><rect x="910" y="110" width="8" height="4"/></g>
+<text x="800" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">app.js</text>
+<text x="670" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">helmet · cors (CORS_ORIGIN)</text>
+<text x="670" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">express.json (2 MB)</text>
+<text x="670" y="174.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">GET /api/health</text>
+<text x="670" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">manejo de 404 y errores</text>
+<rect x="960" y="90" width="300" height="160" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="1234" y="98" width="16" height="20"/><rect x="1230" y="102" width="8" height="4"/><rect x="1230" y="110" width="8" height="4"/></g>
+<text x="1110" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Rutas (routes/) — 16 routers</text>
+<text x="970" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">auth, usuarios, empleados, clientes,</text>
+<text x="970" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tours, disponibilidades, reservas,</text>
+<text x="970" y="174.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">pagos, servicios, asignaciones,</text>
+<text x="970" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">vehiculos, conductores, agencias,</text>
+<text x="970" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipos-servicio, origenes-clientes,</text>
+<text x="970" y="219.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">vendedores</text>
+<rect x="660" y="230" width="280" height="125" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="914" y="238" width="16" height="20"/><rect x="910" y="242" width="8" height="4"/><rect x="910" y="250" width="8" height="4"/></g>
+<text x="800" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Middlewares</text>
+<text x="670" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">verificarToken (JWT + recarga</text>
+<text x="670" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   del usuario y su empresa)</text>
+<text x="670" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">autorizar(permiso) · permitirRoles</text>
+<text x="670" y="329.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">limitarLogin (express-rate-limit)</text>
+<rect x="660" y="375" width="280" height="110" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="914" y="383" width="16" height="20"/><rect x="910" y="387" width="8" height="4"/><rect x="910" y="395" width="8" height="4"/></g>
+<text x="800" y="409.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Configuración (config/)</text>
+<text x="670" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">db.js: pool mysql2</text>
+<text x="670" y="444.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">permisos.js: matriz por rol</text>
+<text x="670" y="459.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">auth.js: JWT_SECRET, expiración</text>
+<rect x="960" y="270" width="300" height="230" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="1234" y="278" width="16" height="20"/><rect x="1230" y="282" width="8" height="4"/><rect x="1230" y="290" width="8" height="4"/></g>
+<text x="1110" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Controladores (controllers/)</text>
+<text x="970" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">reservasController (cupos, FOR UPDATE)</text>
+<text x="970" y="339.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">pagosController (inmutables, anulación)</text>
+<text x="970" y="354.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">asignacionesController (reglas)</text>
+<text x="970" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">servicioController · toursController</text>
+<text x="970" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">disponibilidadesController</text>
+<text x="970" y="399.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">clienteController · empleadosController</text>
+<text x="970" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">vehiculos · conductores · agencias</text>
+<text x="970" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">usuarios · auth · tipos_servicio</text>
+<text x="970" y="444.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">origenes_clientes · vendedores</text>
+<rect x="660" y="505" width="280" height="120" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="914" y="513" width="16" height="20"/><rect x="910" y="517" width="8" height="4"/><rect x="910" y="525" width="8" height="4"/></g>
+<text x="800" y="539.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Reglas compartidas (utils/)</text>
+<text x="670" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">empresa.js: aislamiento y cartera</text>
+<text x="670" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">finanzas.js: saldo y estado financiero</text>
+<text x="670" y="589.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">flota.js: cruce de horarios (2 h)</text>
+<text x="670" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">agencia.js · validacionesAuth.js</text>
+<rect x="960" y="520" width="300" height="125" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="1234" y="528" width="16" height="20"/><rect x="1230" y="532" width="8" height="4"/><rect x="1230" y="540" width="8" height="4"/></g>
+<text x="1110" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Scripts (scripts/)</text>
+<text x="970" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">respaldarBD · migrar</text>
+<text x="970" y="589.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">crearAdmin · restablecerPassword</text>
+<text x="970" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">recorridoIntegral · panelPorRol</text>
+<rect x="960" y="665" width="300" height="75" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<g fill="#ffffff" stroke="#2b3a42"><rect x="1234" y="673" width="16" height="20"/><rect x="1230" y="677" width="8" height="4"/><rect x="1230" y="685" width="8" height="4"/></g>
+<text x="1110" y="699.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Pruebas (tests/)</text>
+<text x="970" y="719.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">17 archivos node:test sobre</text>
+<text x="970" y="734.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">turisgo_prueba_restauracion</text>
+<path d="M1400,280 A135,10 0 0 1 1670,280 L1670,490 A135,10 0 0 1 1400,490 Z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<path d="M1400,280 A135,10 0 0 0 1670,280" fill="none" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="1535" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«base de datos»</text>
+<text x="1535" y="318.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">MySQL 9.6</text>
+<text x="1410" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">sistema_turismo_cartagena</text>
+<text x="1410" y="353.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">16 tablas · 27 llaves foráneas</text>
+<text x="1410" y="368.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">vistas: vista_saldo_servicios,</text>
+<text x="1410" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">   vista_servicios_clientes</text>
+<text x="1410" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">triggers de protección de pagos</text>
+<text x="1410" y="413.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">procedimiento migracion_verificar</text>
+<rect x="1400" y="560" width="270" height="110" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<path d="M1652,560 L1670,578 L1652,578 Z" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="1535" y="578.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«artefacto»</text>
+<text x="1535" y="594.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">TurisGoCartagena-database</text>
+<text x="1410" y="614.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">migraciones/ 000–003 (.sql)</text>
+<text x="1410" y="629.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">respaldos/ (.sql + manifiesto)</text>
+<text x="1410" y="644.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">INCIDENCIAS_DATOS.md</text>
+<path d="M20,850 L1266,850 L1280,864 L1280,900 L20,900 Z" fill="#fff8dc" stroke="#2b3a42"/>
+<text x="28" y="867.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Interfaz entre capas: API REST bajo /api con JSON y token JWT (Authorization: Bearer). El frontend nunca accede a MySQL; toda regla de negocio y todo control</text><text x="28" y="881.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">de permisos se aplican en el backend (la copia de la matriz en el frontend solo decide qué botones mostrar).</text>
+</svg>

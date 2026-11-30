@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1385" height="1106" viewBox="0 0 1385 1106">
+<title>Diagrama de secuencia — Cancelación, vencimiento automático y devolución (migración 004)</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1385" height="1106" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Diagrama de secuencia — Cancelación, vencimiento automático y devolución (migración 004)</text>
+<rect x="35" y="242" width="1315" height="176" fill="#f7fafc" fill-opacity="0.55" stroke="#2b3a42"/><path d="M35,242 L79,242 L79,254 L71,262 L35,262 Z" fill="#e8f1f5" stroke="#2b3a42"/><text x="55" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle" font-weight="bold">alt</text><text x="87" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[dentro de horas_minimas_cancelacion]</text><line x1="35" y1="310" x2="1350" y2="310" stroke="#2b3a42" stroke-dasharray="6,4"/><text x="45" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[en plazo]</text>
+<rect x="710" y="500" width="640" height="80" fill="#f7fafc" fill-opacity="0.55" stroke="#2b3a42"/><path d="M710,500 L754,500 L754,512 L746,520 L710,520 Z" fill="#e8f1f5" stroke="#2b3a42"/><text x="730" y="514.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle" font-weight="bold">loop</text><text x="762" y="514.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[por cada reserva candidata]</text>
+<rect x="260" y="694" width="1090" height="162" fill="#f7fafc" fill-opacity="0.55" stroke="#2b3a42"/><path d="M260,694 L304,694 L304,706 L296,714 L260,714 Z" fill="#e8f1f5" stroke="#2b3a42"/><text x="280" y="708.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle" font-weight="bold">alt</text><text x="312" y="708.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[pago anulado o monto mayor que lo disponible]</text><line x1="260" y1="762" x2="1350" y2="762" stroke="#2b3a42" stroke-dasharray="6,4"/><text x="270" y="777.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[válida]</text>
+<line x1="130" y1="110" x2="130" y2="1056" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="355" y1="110" x2="355" y2="1056" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="580" y1="110" x2="580" y2="1056" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="805" y1="110" x2="805" y2="1056" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="1030" y1="110" x2="1030" y2="1056" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="1255" y1="110" x2="1255" y2="1056" stroke="#5f7380" stroke-dasharray="5,4"/>
+<g stroke="#2b3a42" stroke-width="1.5" fill="none"><circle cx="130" cy="48" r="10" fill="#ffffff"/><line x1="130" y1="58" x2="130" y2="84"/><line x1="113" y1="67" x2="147" y2="67"/><line x1="130" y1="84" x2="116" y2="104"/><line x1="130" y1="84" x2="144" y2="104"/></g>
+<text x="130" y="120.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Turista</text>
+<g stroke="#2b3a42" stroke-width="1.5" fill="none"><circle cx="355" cy="48" r="10" fill="#ffffff"/><line x1="355" y1="58" x2="355" y2="84"/><line x1="338" y1="67" x2="372" y2="67"/><line x1="355" y1="84" x2="341" y2="104"/><line x1="355" y1="84" x2="369" y2="104"/></g>
+<text x="355" y="120.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Empresa</text><text x="355" y="135.6" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">(vendedor / administrador)</text>
+<rect x="507.52" y="60" width="144.96" height="46" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="580" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">reservasController</text><text x="580" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">eliminarReserva</text>
+<rect x="735.88" y="60" width="138.24" height="46" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="805" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">utils/procesos.js</text><text x="805" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">vencerReservas</text>
+<rect x="934" y="60" width="192.00000000000003" height="46" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="1030" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">finanzasEmpresaController</text><text x="1030" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">devoluciones</text>
+<path d="M1226.2,62 A28.8,10 0 0 1 1283.8,62 L1283.8,91 A28.8,10 0 0 1 1226.2,91 Z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<path d="M1226.2,62 A28.8,10 0 0 0 1283.8,62" fill="none" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="1255" y="100.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold"></text><text x="1255" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">MySQL</text>
+<line x1="20" y1="130" x2="1365" y2="130" stroke="#5f7380" stroke-dasharray="2,3"/>
+<rect x="574.98" y="119" width="235.04000000000002" height="22" fill="#ffffff" stroke="#5f7380"/>
+<text x="692.5" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">1. El turista cancela su reserva</text>
+<text x="355" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">DELETE /api/reservas/:id { motivo? }</text>
+<line x1="130" y1="180" x2="577" y2="180" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="917.5" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">BEGIN · reserva FOR UPDATE · política de la empresa</text><text x="917.5" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">· minutos hasta el inicio</text>
+<line x1="580" y1="226" x2="1252" y2="226" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="355" y="278.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">ROLLBACK · 409 FUERA_DE_PLAZO</text>
+<line x1="580" y1="292" x2="133" y2="292" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="917.5" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Libera cupos · estado Cancelada, cancelado_por, cancelado_en,</text><text x="917.5" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">motivo · evento_auditoria · notificación a la empresa</text>
+<line x1="580" y1="370" x2="1252" y2="370" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="355" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">COMMIT · 200 (aviso si hay pagos: la devolución no es automática)</text>
+<line x1="580" y1="402" x2="133" y2="402" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<line x1="20" y1="434" x2="1365" y2="434" stroke="#5f7380" stroke-dasharray="2,3"/>
+<rect x="386.82" y="423" width="611.36" height="22" fill="#ffffff" stroke="#5f7380"/>
+<text x="692.5" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">2. Vencimiento automático (temporizador, POST /api/procesos/ejecutar o npm run procesos)</text>
+<text x="1030" y="470.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Pendientes con vence_en ≤ NOW() y SIN pagos vigentes</text>
+<line x1="805" y1="484" x2="1252" y2="484" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1030" y="536.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">BEGIN · se revalida FOR UPDATE · libera cupos · estado Vencida</text><text x="1030" y="550.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">· evento (usuario: sistema) · notificación al turista · COMMIT</text>
+<line x1="805" y1="564" x2="1252" y2="564" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<line x1="20" y1="596" x2="1365" y2="596" stroke="#5f7380" stroke-dasharray="2,3"/>
+<rect x="497.7" y="585" width="389.6" height="22" fill="#ffffff" stroke="#5f7380"/>
+<text x="692.5" y="600.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">3. Devolución de un pago (no modifica el pago original)</text>
+<text x="692.5" y="632.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">POST /api/devoluciones { id_pago, monto, motivo }</text>
+<line x1="355" y1="646" x2="1027" y2="646" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1142.5" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">pago FOR UPDATE · suma de devoluciones no rechazadas</text>
+<line x1="1030" y1="678" x2="1252" y2="678" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="730.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">409 PAGO_NO_VIGENTE / MONTO_SUPERA_PAGO</text>
+<line x1="1030" y1="744" x2="358" y2="744" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="1142.5" y="794.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">INSERT devolucion (Solicitada) · auditoría · notificar(administrador)</text>
+<line x1="1030" y1="808" x2="1252" y2="808" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="826.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">201 { devolucion }</text>
+<line x1="1030" y1="840" x2="358" y2="840" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="692.5" y="874.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">PATCH /api/devoluciones/:id { accion: aprobar } (administrador)</text>
+<line x1="355" y1="888" x2="1027" y2="888" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="906.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">PATCH { accion: procesar, referencia } — la empresa ya la realizó</text>
+<line x1="355" y1="920" x2="1027" y2="920" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1142.5" y="938.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">UPDATE devolucion (Procesada, procesado_por, procesado_en)</text><text x="1142.5" y="952.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">· auditoría · notificar(turista)</text>
+<line x1="1030" y1="966" x2="1252" y2="966" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<path d="M75,982 L1296,982 L1310,996 L1310,1022 L75,1022 Z" fill="#fff8dc" stroke="#2b3a42"/>
+<text x="83" y="999.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">La plataforma no mueve dinero: "Procesada" registra lo que informa la empresa. El trigger trg_devolucion_no_eliminar impide borrar devoluciones.</text><text x="83" y="1013.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Una reserva con pagos vigentes nunca vence; una reserva vencida no admite pagos.</text>
+</svg>

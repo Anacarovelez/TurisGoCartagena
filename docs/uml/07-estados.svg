@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1790" height="910" viewBox="0 0 1790 910">
+<title>Diagramas de estado — servicio, asignación, reserva y devolución (migración 004)</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1790" height="910" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Diagramas de estado — servicio, asignación, reserva y devolución (migración 004)</text>
+<rect x="20" y="40" width="396.32000000000005" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="28" y="54.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Servicio de transporte (PATCH /api/servicios/:id/estado)</text>
+<rect x="20" y="60" width="760" height="330" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<rect x="810" y="40" width="335.84000000000003" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="818" y="54.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Asignación (PATCH /api/asignaciones/:id/estado)</text>
+<rect x="810" y="60" width="960" height="520" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<rect x="20" y="400" width="90" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="28" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Reserva</text>
+<rect x="20" y="420" width="760" height="380" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<rect x="810" y="590" width="288.8" height="20" fill="#e8f1f5" stroke="#2b3a42"/>
+<text x="818" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="start" font-weight="bold">Devolución (PATCH /api/devoluciones/:id)</text>
+<rect x="810" y="610" width="960" height="190" fill="#f4f8fa" stroke="#2b3a42" stroke-width="1"/>
+<polyline points="63.0,168.8 100.1,168.2" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="230.0,167.0 330.0,167.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="205.2" y="156.0" width="149.7" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="280.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">iniciar</text><text x="280.0" y="180.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(asignación confirmada)</text>
+<polyline points="460.0,167.0 590.0,167.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="450.2" y="156.0" width="149.7" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="525.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">marcar realizado</text><text x="525.0" y="180.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(sin novedad pendiente)</text>
+<polyline points="165.0,189.0 165.0,322.0 330.0,322.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="191.1" y="311.0" width="112.7" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="247.5" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">cancelar + motivo</text>
+<polyline points="395.0,189.0 395.0,300.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="338.6" y="233.5" width="112.7" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="395.0" y="244.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">cancelar + motivo</text>
+<polyline points="853.0,168.8 890.1,168.2" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="1020.0,167.0 1130.0,167.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1006.3" y="156.0" width="137.4" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1075.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">confirmar (conductor)</text>
+<polyline points="1260.0,167.0 1390.0,167.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1262.5" y="156.0" width="125.0" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1325.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">iniciar (conductor)</text>
+<polyline points="1520.0,167.0 1610.0,167.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1527.1" y="156.0" width="75.8" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1565.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">finalizar</text><text x="1565.0" y="180.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(conductor)</text>
+<polyline points="955.0,189.0 955.0,330.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="898.6" y="248.5" width="112.7" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="955.0" y="259.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">rechazar + motivo</text><text x="955.0" y="273.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(conductor)</text>
+<polyline points="1455.0,189.0 1455.0,330.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1386.3" y="278.5" width="137.4" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1455.0" y="289.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">novedad + descripción</text><text x="1455.0" y="303.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(conductor)</text>
+<polyline points="1222.9,186.9 1427.1,332.1" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1299.4" y="238.5" width="51.1" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1325.0" y="249.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">novedad</text>
+<polyline points="1520.0,352.0 1600.0,352.0 1600.0,180.0 1517.8,172.6" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1559.8" y="255.0" width="100.4" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1610.0" y="266.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">atender novedad</text><text x="1610.0" y="279.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(coordinador)</text>
+<polyline points="1011.6,177.8 1075.0,190.0 1075.0,502.0 1130.0,502.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1018.6" y="335.0" width="112.7" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1075.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">cancelar + motivo</text><text x="1075.0" y="359.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(coordinador)</text>
+<polyline points="1195.0,189.0 1195.0,480.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="1455.0,374.0 1455.0,502.0 1260.0,502.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="63.0,528.8 100.1,528.2" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="230.0,527.0 360.0,527.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="238.6" y="516.0" width="112.7" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="295.0" y="527.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">confirmar o pagar</text>
+<polyline points="490.0,527.0 610.0,527.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="518.3" y="516.0" width="63.4" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="550.0" y="527.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">completar</text>
+<polyline points="191.7,547.1 398.3,701.9" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="262.5" y="613.5" width="125.0" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="325.0" y="624.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">cancelar + motivo,</text><text x="325.0" y="638.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">responsable y fecha</text>
+<polyline points="425.0,549.0 425.0,700.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="165.0,549.0 165.0,700.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="74.8" y="613.5" width="180.5" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="165.0" y="624.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">vence_en cumplido y</text><text x="165.0" y="638.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">sin pagos vigentes (proceso)</text>
+<polyline points="434.6,700.2 470.0,620.0 213.3,541.7" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="333.8" y="569.9" width="75.8" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="371.6" y="580.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">reactivar</text><text x="371.6" y="594.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(con cupos)</text>
+<polyline points="853.0,698.8 890.1,698.2" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<polyline points="1020.0,697.0 1150.0,697.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1059.4" y="686.0" width="51.1" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1085.0" y="697.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">aprobar</text>
+<polyline points="1280.0,697.0 1420.0,697.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1275.2" y="686.0" width="149.7" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1350.0" y="697.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">procesar</text><text x="1350.0" y="710.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(la empresa la realizó)</text>
+<polyline points="955.0,719.0 955.0,780.0 1610.1,763.5" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<rect x="1204.7" y="760.8" width="155.8" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="1282.6" y="771.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">rechazar + observaciones</text>
+<polyline points="1215.0,719.0 1215.0,762.0 1610.0,762.0" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<ellipse cx="54" cy="169" rx="9" ry="9" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="54" y="173.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">●</text>
+<ellipse cx="165" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="165" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Programado</text>
+<ellipse cx="395" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="395" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">En curso</text>
+<ellipse cx="655" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="655" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Realizado</text>
+<ellipse cx="395" cy="322" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="395" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Cancelado</text>
+<ellipse cx="844" cy="169" rx="9" ry="9" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="844" y="173.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">●</text>
+<ellipse cx="955" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="955" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Asignada</text>
+<ellipse cx="1195" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1195" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Confirmada</text>
+<ellipse cx="1455" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1455" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">En curso</text>
+<ellipse cx="1675" cy="167" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1675" y="171.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Finalizada</text>
+<ellipse cx="955" cy="352" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="955" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Rechazada</text>
+<ellipse cx="1455" cy="352" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1455" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Con novedad</text>
+<ellipse cx="1195" cy="502" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1195" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Cancelada</text>
+<ellipse cx="54" cy="529" rx="9" ry="9" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="54" y="533.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">●</text>
+<ellipse cx="165" cy="527" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="165" y="531.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Pendiente</text>
+<ellipse cx="425" cy="527" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="425" y="531.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Confirmada</text>
+<ellipse cx="675" cy="527" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="675" y="531.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Completada</text>
+<ellipse cx="425" cy="722" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="425" y="726.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Cancelada</text>
+<ellipse cx="165" cy="722" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="165" y="726.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Vencida</text>
+<ellipse cx="844" cy="699" rx="9" ry="9" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="844" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">●</text>
+<ellipse cx="955" cy="697" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="955" y="701.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Solicitada</text>
+<ellipse cx="1215" cy="697" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1215" y="701.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Aprobada</text>
+<ellipse cx="1485" cy="697" rx="65" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1485" y="701.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Procesada</text>
+<ellipse cx="1670" cy="762" rx="60" ry="22" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1670" y="766.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle">Rechazada</text>
+<path d="M20,820 L1756,820 L1770,834 L1770,890 L20,890 Z" fill="#fff8dc" stroke="#2b3a42"/>
+<text x="28" y="837.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Realizado, Cancelado (servicio), Rechazada, Finalizada, Cancelada (asignación), Completada (reserva), Procesada y Rechazada (devolución) son estados finales.</text><text x="28" y="851.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Cada transición queda en evento_auditoria (quién, cuándo, valor anterior y nuevo, motivo). Las acciones con "motivo" lo exigen (5 a 500 caracteres).</text><text x="28" y="865.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Conductor: solo sobre SUS asignaciones (usuario → empleado → conductor). Coordinador o administrador: cancelar, atender novedad y estados del servicio.</text>
+</svg>

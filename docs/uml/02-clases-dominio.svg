@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1790" height="1090" viewBox="0 0 1790 1090">
+<title>Diagrama de clases del dominio — modelo implementado en MySQL (sistema_turismo_cartagena)</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1790" height="1090" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Diagrama de clases del dominio — modelo implementado en MySQL (sistema_turismo_cartagena)</text>
+<polyline points="895.0,582.0 895.0,730.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="884.0" y="602.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="884.0" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<rect x="872.5" y="645.0" width="45.0" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="895.0" y="656.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">ofrece</text>
+<polyline points="750.0,823.6 680.0,820.4" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="734.5" y="815.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="696.5" y="814.2" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="535.0,730.0 535.0,630.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="546.0" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="546.0" y="650.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="320.0,520.4 390.0,523.6" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="335.5" y="536.1" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="373.5" y="537.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="799.8,274.0 638.4,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="780.7" y="281.2" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="642.3" y="415.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<rect x="714.3" y="341.0" width="69.6" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="749.1" y="352.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">creado_por</text>
+<polyline points="415.0,630.0 295.0,730.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="395.7" y="635.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="300.2" y="715.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1110.0,590.0 1075.0,590.0 1075.0,960.0 235.0,960.0 235.0,930.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1094.0" y="583.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="246.0" y="950.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="30.0,770.0 12.0,770.0 12.0,50.0 810.0,50.0 810.0,90.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="14.0" y="785.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="799.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<rect x="320.8" y="39.0" width="180.5" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="411.0" y="50.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">registrado_por / anulado_por</text>
+<polyline points="895.0,430.0 895.0,274.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="884.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="884.0" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="320.0,447.1 750.0,248.9" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="339.1" y="454.4" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="740.1" y="269.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<rect x="445.6" y="355.0" width="118.9" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="505.0" y="366.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">perfil del turista</text>
+<polyline points="983.8,430.0 1128.8,306.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1003.1" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="1123.8" y="328.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1110.0,191.6 1040.0,188.4" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1094.5" y="183.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1056.5" y="182.2" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<polyline points="1378.0,306.0 1519.3,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1382.8" y="328.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1500.0" y="431.7" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<polyline points="1295.0,90.0 1295.0,66.0 535.0,66.0 535.0,90.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1306.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="524.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<rect x="806.3" y="55.0" width="217.4" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="915.0" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">id_vendedor_origen (migración 003)</text>
+<polyline points="790.0,582.0 790.0,660.0 230.0,660.0 230.0,598.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="779.0" y="602.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="241.0" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<rect x="481.4" y="649.0" width="57.3" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="510.0" y="660.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">registró</text>
+<polyline points="175.0,178.0 175.0,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="164.0" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="164.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="438.0,270.0 265.5,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="418.8" y="276.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="269.8" y="415.1" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="811.1,430.0 634.4,270.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="791.8" y="431.4" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="638.9" y="292.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1010.0,582.0 1010.0,675.0 1720.0,675.0 1720.0,730.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="999.0" y="602.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="1709.0" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1000.0,430.0 1000.0,341.0 1530.0,341.0 1530.0,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1011.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="1519.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1040.0,509.2 1110.0,510.8" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1055.8" y="524.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1093.8" y="525.4" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="70.0,430.0 70.0,371.0 1150.0,371.0 1150.0,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="81.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1139.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<rect x="581.4" y="360.0" width="57.3" height="18" fill="#ffffff" opacity="0.92"/>
+<text x="610.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">contrata</text>
+<polyline points="1546.2,226.0 1339.9,430.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1527.1" y="233.4" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1343.6" y="414.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1255.0,598.0 1255.0,730.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1244.0" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">1</text>
+<text x="1244.0" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<rect x="1198.6" y="615.0" width="112.7" height="32" fill="#ffffff" opacity="0.92"/>
+<text x="1255.0" y="626.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">una por servicio</text><text x="1255.0" y="639.8" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">(regla de la API)</text>
+<polyline points="1470.0,805.9 1400.0,798.1" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1455.3" y="797.2" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1417.1" y="792.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<polyline points="1502.2,598.0 1324.9,730.0" fill="none" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1482.8" y="602.7" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..1</text>
+<text x="1331.1" y="715.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5f7380" text-anchor="middle">0..*</text>
+<rect x="30" y="90" width="290" height="88" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="30" y="90" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="175" y="109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">OrigenCliente</text>
+<text x="38" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_origen_cliente: int «PK»</text>
+<text x="38" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_origen: varchar(50)</text>
+<text x="38" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">descripcion: varchar(100)</text>
+<rect x="390" y="90" width="290" height="180" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="390" y="90" width="290" height="40" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="535" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#5f7380" text-anchor="middle" font-style="italic">«heredada»</text>
+<text x="535" y="121.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Vendedor</text>
+<text x="398" y="146.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_vendedor: int «PK»</text>
+<text x="398" y="162.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombres: varchar(100)</text>
+<text x="398" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">apellidos: varchar(100)</text>
+<text x="398" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">telefono: varchar(20)</text>
+<text x="398" y="210.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">email: varchar(100)</text>
+<text x="398" y="226.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_vinculo: varchar(50)</text>
+<text x="398" y="242.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">comision_porcentaje: decimal(5,2)</text>
+<text x="398" y="258.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_vendedor: varchar(50)</text>
+<rect x="750" y="90" width="290" height="184" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="750" y="90" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="895" y="109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Usuario</text>
+<text x="758" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_usuario: int «PK»</text>
+<text x="758" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombre: varchar(100)</text>
+<text x="758" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">email: varchar(100) «único»</text>
+<text x="758" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">password_hash: varchar(255)</text>
+<text x="758" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">rol: turista | empresa | admin</text>
+<text x="758" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">rol_empresa: administrador | vendedor |</text>
+<text x="758" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">      coordinador | conductor</text>
+<text x="758" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_usuario: Activo | Inactivo</text>
+<text x="758" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_creacion, ultimo_acceso: timestamp</text>
+<rect x="1110" y="90" width="290" height="216" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="1110" y="90" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1255" y="109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Empleado</text>
+<text x="1118" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_empleado: int «PK»</text>
+<text x="1118" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_documento, numero_documento</text>
+<text x="1118" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombres, apellidos: varchar(100)</text>
+<text x="1118" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">telefono, email</text>
+<text x="1118" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">cargo: Administrador | Vendedor |</text>
+<text x="1118" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">      Coordinador | Conductor | Guía | Otro</text>
+<text x="1118" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_vinculo: varchar(50)</text>
+<text x="1118" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">comision_porcentaje: decimal(5,2)</text>
+<text x="1118" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_vinculacion: date</text>
+<text x="1118" y="278.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_empleado: Activo | Inactivo</text>
+<text x="1118" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">creado_en: timestamp</text>
+<rect x="1470" y="90" width="290" height="136" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="1470" y="90" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1615" y="109.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">TipoServicio</text>
+<text x="1478" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_tipo_servicio: int «PK»</text>
+<text x="1478" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombre_servicio: varchar(100)</text>
+<text x="1478" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">descripcion: varchar(200)</text>
+<text x="1478" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">capacidad_minima, capacidad_maxima: int</text>
+<text x="1478" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tarifa_base: decimal(10,2)</text>
+<text x="1478" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_servicio: varchar(50)</text>
+<rect x="30" y="430" width="290" height="168" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="30" y="430" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="175" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Cliente</text>
+<text x="38" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_cliente: int «PK»</text>
+<text x="38" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_documento: varchar(20)</text>
+<text x="38" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">numero_documento: varchar(50)</text>
+<text x="38" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombres, apellidos: varchar(100)</text>
+<text x="38" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">telefono: varchar(30)</text>
+<text x="38" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">email: varchar(100)</text>
+<text x="38" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nacionalidad: varchar(50)</text>
+<text x="38" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">observaciones: text</text>
+<rect x="390" y="430" width="290" height="200" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="390" y="430" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="535" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Reserva</text>
+<text x="398" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_reserva: int «PK»</text>
+<text x="398" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_reserva: datetime</text>
+<text x="398" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">cantidad_personas: int</text>
+<text x="398" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">precio_unitario: decimal(10,2)</text>
+<text x="398" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">total: decimal(12,2)</text>
+<text x="398" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_reserva: Pendiente | Confirmada |</text>
+<text x="398" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">      Cancelada | Completada</text>
+<text x="398" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">canal: Marketplace | WhatsApp | Llamada |</text>
+<text x="398" y="602.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">      Venta directa | Otro | No registrado</text>
+<text x="398" y="618.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">observaciones: text</text>
+<rect x="750" y="430" width="290" height="152" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="750" y="430" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="895" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Agencia (empresa)</text>
+<text x="758" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_agencia: int «PK»</text>
+<text x="758" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombre_agencia: varchar(100)</text>
+<text x="758" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nit: varchar(50)</text>
+<text x="758" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">telefono, email</text>
+<text x="758" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">direccion: varchar(150)</text>
+<text x="758" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">contacto_principal: varchar(100)</text>
+<text x="758" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_agencia: Activa | Inactiva</text>
+<rect x="1110" y="430" width="290" height="168" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="1110" y="430" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1255" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Servicio</text>
+<text x="1118" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_servicio: int «PK»</text>
+<text x="1118" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_servicio: date</text>
+<text x="1118" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">hora_servicio: time</text>
+<text x="1118" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">origen_ruta, destino_ruta: varchar(100)</text>
+<text x="1118" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">cantidad_pasajeros: int</text>
+<text x="1118" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">valor_total: decimal(10,2)</text>
+<text x="1118" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_servicio: varchar(50)</text>
+<text x="1118" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">observaciones: text</text>
+<rect x="1470" y="430" width="290" height="168" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="1470" y="430" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1615" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Conductor</text>
+<text x="1478" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_conductor: int «PK»</text>
+<text x="1478" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_documento, numero_documento «único»</text>
+<text x="1478" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombres, apellidos: varchar(100)</text>
+<text x="1478" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">telefono: varchar(20)</text>
+<text x="1478" y="538.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">numero_licencia: varchar(50)</text>
+<text x="1478" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">categoria_licencia: varchar(10)</text>
+<text x="1478" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_vencimiento_licencia: date</text>
+<text x="1478" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_conductor: varchar(50)</text>
+<rect x="30" y="730" width="290" height="200" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="30" y="730" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="175" y="749.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Pago</text>
+<text x="38" y="774.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_pago: int «PK»</text>
+<text x="38" y="790.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_pago: date</text>
+<text x="38" y="806.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">monto_pago: decimal(10,2)  {&gt; 0}</text>
+<text x="38" y="822.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">metodo_pago: varchar(50)</text>
+<text x="38" y="838.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">referencia_pago: varchar(100)</text>
+<text x="38" y="854.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">observaciones_pago: text</text>
+<text x="38" y="870.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_pago: Vigente | Anulado</text>
+<text x="38" y="886.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">registrado_en: timestamp</text>
+<text x="38" y="902.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">anulado_en: datetime</text>
+<text x="38" y="918.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">motivo_anulacion: varchar(255)</text>
+<rect x="390" y="730" width="290" height="168" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="390" y="730" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="535" y="749.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">DisponibilidadExperiencia</text>
+<text x="398" y="774.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_disponibilidad: int «PK»</text>
+<text x="398" y="790.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha: date</text>
+<text x="398" y="806.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">hora_inicio, hora_fin: time</text>
+<text x="398" y="822.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">cupos_totales: int</text>
+<text x="398" y="838.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">cupos_reservados: int</text>
+<text x="398" y="854.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_disponibilidad: Activa | Inactiva</text>
+<text x="398" y="870.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">creado_en: timestamp</text>
+<text x="398" y="886.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">{único: experiencia + fecha + hora_inicio}</text>
+<rect x="750" y="730" width="290" height="200" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="750" y="730" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="895" y="749.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Experiencia</text>
+<text x="758" y="774.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_experiencia: int «PK»</text>
+<text x="758" y="790.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">nombre_experiencia: varchar(150)</text>
+<text x="758" y="806.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">descripcion: text</text>
+<text x="758" y="822.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">ubicacion: varchar(150)</text>
+<text x="758" y="838.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">duracion_horas: decimal(5,2)</text>
+<text x="758" y="854.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">precio_por_persona: decimal(10,2)</text>
+<text x="758" y="870.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">capacidad_maxima: int</text>
+<text x="758" y="886.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_experiencia: varchar(30)</text>
+<text x="758" y="902.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">imagen_url: varchar(500)</text>
+<text x="758" y="918.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_creacion: timestamp</text>
+<rect x="1110" y="730" width="290" height="104" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="1110" y="730" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1255" y="749.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">AsignacionServicio</text>
+<text x="1118" y="774.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_asignacion: int «PK»</text>
+<text x="1118" y="790.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">fecha_asignacion: date</text>
+<text x="1118" y="806.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">hora_asignacion: time</text>
+<text x="1118" y="822.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">observaciones_asignacion: text</text>
+<rect x="1470" y="730" width="290" height="184" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/>
+<rect x="1470" y="730" width="290" height="28" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/>
+<text x="1615" y="749.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold">Vehiculo</text>
+<text x="1478" y="774.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">id_vehiculo: int «PK»</text>
+<text x="1478" y="790.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">placa: varchar(20) «único»</text>
+<text x="1478" y="806.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">tipo_vehiculo: varchar(50)</text>
+<text x="1478" y="822.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">marca, modelo: varchar(50)</text>
+<text x="1478" y="838.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">capacidad_pasajeros: int</text>
+<text x="1478" y="854.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">color: varchar(30)</text>
+<text x="1478" y="870.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">anio: int</text>
+<text x="1478" y="886.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">estado_vehiculo: varchar(50)</text>
+<text x="1478" y="902.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">disponibilidad: varchar(30)</text>
+<path d="M30,985 L1026,985 L1040,999 L1040,1067 L30,1067 Z" fill="#fff8dc" stroke="#2b3a42"/>
+<text x="38" y="1002.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Pago: pertenece a una reserva O a un servicio (CHECK chk_pago_un_destino); no se elimina ni se modifica su monto (triggers de la migración 002);</text><text x="38" y="1016.3" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">se anula con motivo, autor y fecha. Vendedor: tabla heredada; sus registros se migraron a Empleado (cargo Vendedor).</text><text x="38" y="1030.6" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Las llaves foráneas se representan como asociaciones y no se repiten como atributos. Fuente: esquema MySQL real (respaldo 20261126-163310).</text><text x="38" y="1044.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">No se incluye schema_migracion (tabla técnica de control de migraciones, sin relación con el dominio).</text>
+</svg>

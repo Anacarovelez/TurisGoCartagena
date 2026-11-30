@@ -1,0 +1,9 @@
+# Los respaldos contienen datos personales (correos, teléfonos, documentos)
+# y hashes de contraseñas: nunca deben subirse al repositorio.
+respaldos/
+
+# Volcados históricos: también contienen datos de la base
+historico/*.sql
+
+# Respaldos de la base de entrega (datos ficticios; se regeneran con los scripts de entrega/)
+respaldos-entrega/

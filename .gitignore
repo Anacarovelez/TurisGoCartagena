@@ -1,16 +1,53 @@
-
-# Credenciales y variables de entorno
+# Credenciales y configuración privada
 .env
 .env.*
 !.env.example
+!.env.production.example
+privado/
 
-# Dependencias
+# Credenciales de AWS y llaves (despliegue)
+.aws/
+*.pem
+*.key
+*accessKeys*.csv
+credentials.csv
+
+*.csv
+.turisgo-aws/
+
+# Respaldos de la base: contienen datos personales y hashes de contraseñas
+TurisGoCartagena-database/respaldos/
+TurisGoCartagena-database/respaldos-entrega/
+# Volcados antiguos con correos personales (solo historial local)
+TurisGoCartagena-database/historico/
+
+# Paquete de distribución generado (se reconstruye; no es fuente)
+TurisGo_Cartagena_Entrega/
+TurisGo_Cartagena_Entrega.zip
+
+# Versiones viejas de la colección y del diagrama de la propuesta AWS
+postman/historico/
+docs/uml/11-arquitectura-aws-propuesta.*
+docs/uml/diagrama-aws.js
+
+# Documentación personal y entregas universitarias: se quedan solo en el equipo.
+# De docs/ solo se versiona docs/uml/ (diagramas y su generador).
+docs/*
+!docs/uml/
+TurisGoCartagena-database/INCIDENCIAS_DATOS.md
+~$*
+
+# Material archivado (copias antiguas, ZIP de octubre): no forma parte del código entregable
+archivo/
+
+# Dependencias y compilaciones
 node_modules/
+dist/
 
-# Logs
-npm-debug.log*
+# Configuración local de herramientas
+.claude/
+
+# Logs y archivos del sistema
 *.log
-
-# Archivos del sistema
 .DS_Store
 Thumbs.db

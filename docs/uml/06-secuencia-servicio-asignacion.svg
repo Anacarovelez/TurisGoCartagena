@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1385" height="1432" viewBox="0 0 1385 1432">
+<title>Diagrama de secuencia — Registro de un servicio y asignación de vehículo y conductor</title>
+<defs>
+  <marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b3a42"/></marker>
+  <marker id="abierta" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2b3a42" stroke-width="1.3"/></marker>
+  <marker id="herencia" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.2"/></marker>
+</defs>
+<rect x="0" y="0" width="1385" height="1432" fill="#ffffff"/>
+<text x="20" y="26.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b262c" text-anchor="start" font-weight="bold">Diagrama de secuencia — Registro de un servicio y asignación de vehículo y conductor</text>
+<rect x="260" y="424" width="640" height="162" fill="#f7fafc" fill-opacity="0.55" stroke="#2b3a42"/><path d="M260,424 L304,424 L304,436 L296,444 L260,444 Z" fill="#e8f1f5" stroke="#2b3a42"/><text x="280" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle" font-weight="bold">alt</text><text x="312" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[cliente ajeno]</text><line x1="260" y1="492" x2="900" y2="492" stroke="#2b3a42" stroke-dasharray="6,4"/><text x="270" y="507.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[cliente válido]</text>
+<rect x="260" y="856" width="1090" height="254" fill="#f7fafc" fill-opacity="0.55" stroke="#2b3a42"/><path d="M260,856 L304,856 L304,868 L296,876 L260,876 Z" fill="#e8f1f5" stroke="#2b3a42"/><text x="280" y="870.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle" font-weight="bold">alt</text><text x="312" y="870.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[servicio, vehículo o conductor de otra empresa]</text><line x1="260" y1="924" x2="1350" y2="924" stroke="#2b3a42" stroke-dasharray="6,4"/><text x="270" y="939.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[regla de negocio incumplida]</text><line x1="260" y1="1016" x2="1350" y2="1016" stroke="#2b3a42" stroke-dasharray="6,4"/><text x="270" y="1031.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start" font-style="italic">[todas las reglas se cumplen]</text>
+<line x1="130" y1="110" x2="130" y2="1382" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="355" y1="110" x2="355" y2="1382" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="580" y1="110" x2="580" y2="1382" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="805" y1="110" x2="805" y2="1382" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="1030" y1="110" x2="1030" y2="1382" stroke="#5f7380" stroke-dasharray="5,4"/>
+<line x1="1255" y1="110" x2="1255" y2="1382" stroke="#5f7380" stroke-dasharray="5,4"/>
+<g stroke="#2b3a42" stroke-width="1.5" fill="none"><circle cx="130" cy="48" r="10" fill="#ffffff"/><line x1="130" y1="58" x2="130" y2="84"/><line x1="113" y1="67" x2="147" y2="67"/><line x1="130" y1="84" x2="116" y2="104"/><line x1="130" y1="84" x2="144" y2="104"/></g>
+<text x="130" y="120.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Coordinador</text><text x="130" y="135.6" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">(o administrador)</text>
+<rect x="295.96" y="60" width="118.08000000000001" height="46" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="355" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Frontend</text><text x="355" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Flota · api.js</text>
+<rect x="480.64" y="60" width="198.72000000000003" height="46" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="580" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">Middleware</text><text x="580" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">verificarToken · autorizar</text>
+<rect x="732.52" y="60" width="144.96" height="31" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="805" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">servicioController</text>
+<rect x="944.08" y="60" width="171.84" height="46" fill="#e8f1f5" stroke="#2b3a42" stroke-width="1.2"/><text x="1030" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">asignacionesController</text><text x="1030" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">+ utils/flota.js</text>
+<path d="M1226.2,62 A28.8,10 0 0 1 1283.8,62 L1283.8,91 A28.8,10 0 0 1 1226.2,91 Z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.3"/>
+<path d="M1226.2,62 A28.8,10 0 0 0 1283.8,62" fill="none" stroke="#2b3a42" stroke-width="1.3"/>
+<text x="1255" y="100.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1b262c" text-anchor="middle" font-weight="bold"></text><text x="1255" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">MySQL</text>
+<line x1="20" y1="130" x2="1365" y2="130" stroke="#5f7380" stroke-dasharray="2,3"/>
+<rect x="554.8199999999999" y="119" width="275.36" height="22" fill="#ffffff" stroke="#5f7380"/>
+<text x="692.5" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">1. Registrar el servicio de transporte</text>
+<text x="242.5" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Completa fecha, hora, ruta, pasajeros,</text><text x="242.5" y="180.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">valor, cliente y tipo de servicio</text>
+<line x1="130" y1="194" x2="352" y2="194" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="467.5" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">POST /api/servicios (estado Programado)</text><text x="467.5" y="226.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Bearer &lt;JWT&gt;</text>
+<line x1="355" y1="240" x2="577" y2="240" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="917.5" y="258.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Recarga el usuario; autorizar(servicios.gestionar)</text><text x="917.5" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">(401 / 403 si no corresponde)</text>
+<line x1="580" y1="286" x2="1252" y2="286" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">next()</text>
+<line x1="580" y1="318" x2="802" y2="318" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="819" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">Valida fecha, hora, textos, pasajeros,</text><text x="819" y="350.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="start">valor e IDs (si no → 400)</text>
+<polyline points="805,364 839,364 839,380 808,380" fill="none" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1030" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">¿El cliente está en la cartera de la empresa?</text>
+<line x1="805" y1="408" x2="1252" y2="408" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="580" y="460.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">404</text>
+<line x1="805" y1="474" x2="358" y2="474" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="1030" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">INSERT servicio (id_agencia del token)</text>
+<line x1="805" y1="538" x2="1252" y2="538" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="580" y="556.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">201 { id_servicio }</text>
+<line x1="805" y1="570" x2="358" y2="570" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<line x1="20" y1="602" x2="1365" y2="602" stroke="#5f7380" stroke-dasharray="2,3"/>
+<rect x="578.34" y="591" width="228.32000000000002" height="22" fill="#ffffff" stroke="#5f7380"/>
+<text x="692.5" y="606.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">2. Asignar vehículo y conductor</text>
+<text x="242.5" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Elige vehículo y conductor para el servicio</text>
+<line x1="130" y1="652" x2="352" y2="652" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="467.5" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">POST /api/asignaciones</text><text x="467.5" y="684.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">{ id_servicio, id_vehiculo, id_conductor }</text>
+<line x1="355" y1="698" x2="577" y2="698" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="805" y="716.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">autorizar(asignaciones.gestionar) · next()</text>
+<line x1="580" y1="730" x2="1027" y2="730" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1142.5" y="748.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">BEGIN · SELECT servicio FOR UPDATE</text>
+<line x1="1030" y1="762" x2="1252" y2="762" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1142.5" y="780.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">SELECT vehículo FOR UPDATE · SELECT conductor FOR UPDATE</text>
+<line x1="1030" y1="794" x2="1252" y2="794" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1142.5" y="812.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">¿Ya tiene asignación? · choqueDeHorario(vehículo, conductor,</text><text x="1142.5" y="826.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">fecha, hora) con ventana de 120 minutos</text>
+<line x1="1030" y1="840" x2="1252" y2="840" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="892.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">ROLLBACK · 404 (para la empresa, lo ajeno no existe)</text>
+<line x1="1030" y1="906" x2="358" y2="906" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="692.5" y="956.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">ROLLBACK · 409 con motivo: SERVICIO_CERRADO, VEHICULO_INACTIVO,</text><text x="692.5" y="970.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">VEHICULO_NO_DISPONIBLE, CAPACIDAD_INSUFICIENTE, CONDUCTOR_INACTIVO,</text><text x="692.5" y="983.9" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">LICENCIA_VENCIDA, SERVICIO_YA_ASIGNADO o RECURSO_OCUPADO</text>
+<line x1="1030" y1="998" x2="358" y2="998" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="1142.5" y="1048.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">INSERT asignacion_servicio · COMMIT</text>
+<line x1="1030" y1="1062" x2="1252" y2="1062" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="1080.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">201 { id_asignacion }</text>
+<line x1="1030" y1="1094" x2="358" y2="1094" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<text x="242.5" y="1128.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">Actualiza la pestaña Asignaciones</text><text x="242.5" y="1142.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">(o muestra el motivo del rechazo)</text>
+<line x1="355" y1="1156" x2="133" y2="1156" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+<line x1="20" y1="1172" x2="1365" y2="1172" stroke="#5f7380" stroke-dasharray="2,3"/>
+<rect x="598.5" y="1161" width="188.00000000000003" height="22" fill="#ffffff" stroke="#5f7380"/>
+<text x="692.5" y="1176.0" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1b262c" text-anchor="middle" font-weight="bold">3. Consulta del conductor</text>
+<text x="467.5" y="1208.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">GET /api/servicios · GET /api/asignaciones</text><text x="467.5" y="1222.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">(sesión del conductor)</text>
+<line x1="355" y1="1236" x2="577" y2="1236" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="805" y="1254.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">autorizar(asignaciones.ver) · next()</text>
+<line x1="580" y1="1268" x2="1027" y2="1268" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="1142.5" y="1286.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">SELECT … WHERE s.id_agencia = agencia del token</text><text x="1142.5" y="1300.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">AND a.id_conductor = conductor del usuario (usuario → empleado → conductor)</text>
+<line x1="1030" y1="1314" x2="1252" y2="1314" stroke="#2b3a42" stroke-width="1.2" marker-end="url(#flecha)"/>
+<text x="692.5" y="1332.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1b262c" text-anchor="middle">200 solo SUS servicios y asignaciones (con la 004 las opera: ver diagrama 08)</text>
+<line x1="1030" y1="1346" x2="358" y2="1346" stroke="#2b3a42" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#abierta)"/>
+</svg>
