@@ -13468,6 +13468,246 @@
 					]
 				}
 			]
+		},
+		{
+			"name": "Pruebas AWS (solo lectura)",
+			"description": "Peticiones seguras para el sistema desplegado en AWS (entorno \"TurisGo AWS\"). Solo consultan: ninguna crea, modifica ni borra datos de negocio. El login solo actualiza la fecha de último acceso de la cuenta demo. NO ejecutes las demás carpetas contra AWS: crean y borran datos de prueba.",
+			"item": [
+				{
+					"name": "Health de la API y de la base",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									"pm.test('Responde 200', () => pm.response.to.have.status(200));",
+									"pm.test('API OK y base conectada', () => { const d = pm.response.json(); pm.expect(d.estado).to.eql('OK'); pm.expect(d.base_datos).to.eql('conectada'); });"
+								]
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"auth": {
+							"type": "noauth"
+						},
+						"url": {
+							"raw": "{{apiUrl}}/health",
+							"host": [
+								"{{apiUrl}}"
+							],
+							"path": [
+								"health"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Listar experiencias (público)",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									"pm.test('Responde 200', () => pm.response.to.have.status(200));",
+									"const d = pm.response.json();",
+									"pm.test('Devuelve al menos una experiencia', () => { pm.expect(d).to.be.an('array'); pm.expect(d.length).to.be.above(0); });",
+									"pm.test('Cada experiencia trae empresa y precio', () => d.forEach(e => { pm.expect(e.nombre_experiencia).to.be.a('string'); pm.expect(e).to.have.property('precio_por_persona'); }));",
+									"if (d.length) pm.collectionVariables.set('idExpAws', d[0].id_experiencia);"
+								]
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"auth": {
+							"type": "noauth"
+						},
+						"url": {
+							"raw": "{{apiUrl}}/tours",
+							"host": [
+								"{{apiUrl}}"
+							],
+							"path": [
+								"tours"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Detalle de una experiencia (público)",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									"pm.test('Responde 200', () => pm.response.to.have.status(200));",
+									"pm.test('Es la experiencia pedida, con su empresa', () => { const d = pm.response.json(); pm.expect(d.id_experiencia).to.eql(Number(pm.collectionVariables.get('idExpAws'))); pm.expect(d.nombre_agencia).to.be.a('string'); });"
+								]
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"auth": {
+							"type": "noauth"
+						},
+						"url": {
+							"raw": "{{apiUrl}}/tours/{{idExpAws}}",
+							"host": [
+								"{{apiUrl}}"
+							],
+							"path": [
+								"tours",
+								"{{idExpAws}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Horarios reservables de la experiencia (público)",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									"pm.test('Responde 200', () => pm.response.to.have.status(200));",
+									"const d = pm.response.json();",
+									"pm.test('Devuelve una lista de horarios', () => pm.expect(d).to.be.an('array'));",
+									"pm.test('Todos son de esa experiencia y tienen cupo', () => d.forEach(h => { pm.expect(h.id_experiencia).to.eql(Number(pm.collectionVariables.get('idExpAws'))); pm.expect(h.cupos_disponibles).to.be.above(0); }));"
+								]
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"auth": {
+							"type": "noauth"
+						},
+						"url": {
+							"raw": "{{apiUrl}}/disponibilidades?id_experiencia={{idExpAws}}&futuras=1",
+							"host": [
+								"{{apiUrl}}"
+							],
+							"path": [
+								"disponibilidades"
+							],
+							"query": [
+								{
+									"key": "id_experiencia",
+									"value": "{{idExpAws}}"
+								},
+								{
+									"key": "futuras",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login con la cuenta demo de turista",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									"pm.test('Responde 200', () => pm.response.to.have.status(200));",
+									"const d = pm.response.json();",
+									"pm.test('Devuelve un token', () => pm.expect(d.token).to.be.a('string'));",
+									"if (d.token) pm.collectionVariables.set('tokenAws', d.token);"
+								]
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"auth": {
+							"type": "noauth"
+						},
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"{{turistaEmail}}\",\n    \"password\": \"{{turistaPassword}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{apiUrl}}/auth/login",
+							"host": [
+								"{{apiUrl}}"
+							],
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Perfil del usuario autenticado",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"type": "text/javascript",
+								"exec": [
+									"pm.test('Responde 200', () => pm.response.to.have.status(200));",
+									"pm.test('Es la cuenta con la que se inició sesión', () => { const d = pm.response.json(); pm.expect(JSON.stringify(d)).to.include(pm.environment.get('turistaEmail')); });",
+									"pm.test('No expone la contraseña', () => pm.expect(JSON.stringify(pm.response.json())).to.not.match(/password|contrasena/i));"
+								]
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [],
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{tokenAws}}",
+									"type": "string"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{apiUrl}}/auth/perfil",
+							"host": [
+								"{{apiUrl}}"
+							],
+							"path": [
+								"auth",
+								"perfil"
+							]
+						}
+					},
+					"response": []
+				}
+			]
 		}
 	],
 	"auth": {
@@ -13723,6 +13963,14 @@
 		},
 		{
 			"key": "fechaFinReporte",
+			"value": ""
+		},
+		{
+			"key": "idExpAws",
+			"value": ""
+		},
+		{
+			"key": "tokenAws",
 			"value": ""
 		}
 	]
